@@ -4,9 +4,9 @@ DuckStore es una tienda online ficticia desarrollada como primer proyecto colabo
 
 El objetivo principal del proyecto fue aplicar los fundamentos de HTML, CSS y JavaScript, aprender el flujo de trabajo con Git y GitHub y desarrollar una aplicación web en equipo.
 
-**Repositorio:** https://github.com/gmp395/pe-duckstore-team5-digital-academy
+**Repositorio:** https://github.com/gmp395/duckstore
 
-**Demo:** https://gmp395.github.io/pe-duckstore-team5-digital-academy/
+**Demo:** https://gmp395.github.io/duckstore/
 
 ---
 
@@ -74,7 +74,7 @@ Este proyecto supuso una primera toma de contacto con el desarrollo de aplicacio
 ## Estructura del proyecto
 
 ```text
-pe-duckstore-team5-digital-academy/
+duckstore/
 │
 ├── assets/
 │   ├── db/
@@ -99,13 +99,13 @@ pe-duckstore-team5-digital-academy/
 1. Clonar el repositorio.
 
 ```bash
-git clone https://github.com/gmp395/pe-duckstore-team5-digital-academy.git
+git clone https://github.com/gmp395/duckstore.git
 ```
 
 2. Acceder al directorio del proyecto.
 
 ```bash
-cd pe-duckstore-team5-digital-academy
+cd duckstore
 ```
 
 3. Abrir `index.html` en el navegador o ejecutar el proyecto mediante **Live Server** desde Visual Studio Code.
